@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <!-- Main pastel gradient -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe4f0"/>
+      <stop offset="35%" stop-color="#fce7f3"/>
+      <stop offset="70%" stop-color="#ede9fe"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+
+    <!-- Text gradient -->
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#db2777"/>
+      <stop offset="50%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+
+    <!-- Soft blur glow -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Sparkle shape -->
+    <symbol id="sparkle" viewBox="0 0 24 24">
+      <path d="M12 0 L13.5 9 L24 12 L13.5 15 L12 24 L10.5 15 L0 12 L10.5 9 Z"/>
+    </symbol>
+
+    <!-- Heart shape -->
+    <symbol id="heart" viewBox="0 0 24 24">
+      <path d="M12 21s-7-4.5-9.5-9C.5 8 2.5 4 6.5 4c2 0 3.5 1 5.5 3 2-2 3.5-3 5.5-3 4 0 6 4 4 8-2.5 4.5-9.5 9-9.5 9z"/>
+    </symbol>
+
+    <!-- Star shape -->
+    <symbol id="star" viewBox="0 0 24 24">
+      <path d="M12 2 L14.6 8.5 L21.5 9 L16.2 13.5 L17.8 20.5 L12 16.8 L6.2 20.5 L7.8 13.5 L2.5 9 L9.4 8.5 Z"/>
+    </symbol>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" fill="url(#bg)" rx="24"/>
+
+  <!-- Decorative blobs -->
+  <circle cx="120" cy="60" r="120" fill="#fbcfe8" opacity="0.45" filter="url(#glow)"/>
+  <circle cx="1080" cy="260" r="140" fill="#ddd6fe" opacity="0.45" filter="url(#glow)"/>
+  <circle cx="600" cy="320" r="90" fill="#bae6fd" opacity="0.35" filter="url(#glow)"/>
+
+  <!-- Floating sparkles -->
+  <use href="#sparkle" x="140" y="60" width="20" height="20" fill="#db2777" opacity="0.7"/>
+  <use href="#sparkle" x="1040" y="80" width="16" height="16" fill="#a855f7" opacity="0.6"/>
+  <use href="#sparkle" x="200" y="240" width="14" height="14" fill="#6366f1" opacity="0.6"/>
+  <use href="#sparkle" x="980" y="220" width="22" height="22" fill="#db2777" opacity="0.55"/>
+  <use href="#sparkle" x="600" y="40" width="12" height="12" fill="#f472b6" opacity="0.7"/>
+
+  <!-- Hearts -->
+  <use href="#heart" x="80" y="160" width="28" height="28" fill="#f472b6" opacity="0.6"/>
+  <use href="#heart" x="1080" y="140" width="22" height="22" fill="#f9a8d4" opacity="0.7"/>
+
+  <!-- Stars -->
+  <use href="#star" x="320" y="70" width="18" height="18" fill="#a855f7" opacity="0.6"/>
+  <use href="#star" x="870" y="240" width="16" height="16" fill="#6366f1" opacity="0.55"/>
+
+  <!-- Little dotted accents -->
+  <circle cx="260" cy="120" r="3" fill="#db2777" opacity="0.5"/>
+  <circle cx="940" cy="150" r="3" fill="#a855f7" opacity="0.5"/>
+  <circle cx="500" cy="270" r="3" fill="#6366f1" opacity="0.5"/>
+  <circle cx="720" cy="260" r="3" fill="#db2777" opacity="0.5"/>
+
+  <!-- Main Name -->
+  <text x="600" y="150"
+        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="76"
+        font-weight="700"
+        text-anchor="middle"
+        fill="url(#textGrad)"
+        letter-spacing="1">
+    Priya Parmar
+  </text>
+
+  <!-- Divider with sparkles -->
+  <text x="600" y="192"
+        font-family="Arial, sans-serif"
+        font-size="20"
+        text-anchor="middle"
+        fill="#db2777"
+        opacity="0.85">
+    ✦   ✦   ✦
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="226"
+        font-family="'Fira Code', 'Courier New', monospace"
+        font-size="20"
+        font-weight="500"
+        text-anchor="middle"
+        fill="#7e22ce"
+        opacity="0.9">
+    software developer  ·  cute uis &amp; powerful web apps
+  </text>
+
+  <!-- Kaomoji accent -->
+  <text x="600" y="262"
+        font-family="Arial, sans-serif"
+        font-size="18"
+        text-anchor="middle"
+        fill="#db2777"
+        opacity="0.75">
+    ꒰ঌ( ˶ˆ ᗜ ˆ˵ )໒꒱
+  </text>
+
+  <!-- Bottom wavy line -->
+  <path d="M 0 300 Q 150 280, 300 300 T 600 300 T 900 300 T 1200 300"
+        fill="none"
+        stroke="#f9a8d4"
+        stroke-width="3"
+        opacity="0.6"/>
+</svg>
