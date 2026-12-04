@@ -1,137 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
   <defs>
-    <!-- Dark background gradient -->
+    <!-- Deep Black Background -->
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0f172a"/> <!-- Deep Slate -->
-      <stop offset="50%" stop-color="#1e1b4b"/> <!-- Deep Indigo -->
-      <stop offset="100%" stop-color="#2e1065"/> <!-- Deep Purple -->
+      <stop offset="0%" stop-color="#000000"/>
+      <stop offset="100%" stop-color="#0a0a0a"/>
     </linearGradient>
 
-    <!-- Bright neon text gradient -->
+    <!-- Neon Text Gradient (Pink to Purple) -->
     <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f472b6"/> <!-- Pink -->
-      <stop offset="50%" stop-color="#c084fc"/> <!-- Purple -->
-      <stop offset="100%" stop-color="#818cf8"/> <!-- Indigo -->
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
 
-    <!-- Glow filters -->
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="25" result="blur"/>
+    <!-- Intense Glow Filter -->
+    <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
       <feMerge>
+        <feMergeNode in="blur"/>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <filter id="starGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-
-    <!-- Shapes -->
-    <symbol id="sparkle" viewBox="0 0 24 24">
-      <path d="M12 0 L13.5 9 L24 12 L13.5 15 L12 24 L10.5 15 L0 12 L10.5 9 Z"/>
-    </symbol>
-    <symbol id="heart" viewBox="0 0 24 24">
-      <path d="M12 21s-7-4.5-9.5-9C.5 8 2.5 4 6.5 4c2 0 3.5 1 5.5 3 2-2 3.5-3 5.5-3 4 0 6 4 4 8-2.5 4.5-9.5 9-9.5 9z"/>
-    </symbol>
-    <symbol id="star" viewBox="0 0 24 24">
-      <path d="M12 2 L14.6 8.5 L21.5 9 L16.2 13.5 L17.8 20.5 L12 16.8 L6.2 20.5 L7.8 13.5 L2.5 9 L9.4 8.5 Z"/>
-    </symbol>
   </defs>
 
-  <!-- Background -->
-  <rect width="1200" height="320" fill="url(#bg)" rx="24"/>
+  <!-- Solid Black Background -->
+  <rect width="1200" height="300" fill="url(#bg)" rx="16"/>
+  
+  <!-- Neon Border Accent -->
+  <rect x="2" y="2" width="1196" height="296" fill="none" stroke="#a855f7" stroke-width="2" opacity="0.3" rx="16"/>
 
-  <!-- Dark Glowing Orbs -->
-  <circle cx="150" cy="70" r="130" fill="#db2777" opacity="0.15" filter="url(#glow)"/>
-  <circle cx="1050" cy="250" r="150" fill="#6d28d9" opacity="0.2" filter="url(#glow)"/>
-  <circle cx="600" cy="350" r="100" fill="#4338ca" opacity="0.25" filter="url(#glow)"/>
+  <!-- Abstract sharp tech lines -->
+  <path d="M 0 250 L 300 250 L 400 150 L 800 150 L 900 250 L 1200 250" fill="none" stroke="#f472b6" stroke-width="1.5" opacity="0.15" />
+  <path d="M 0 50 L 250 50 L 350 150 L 850 150 L 950 50 L 1200 50" fill="none" stroke="#a855f7" stroke-width="1.5" opacity="0.15" />
 
-  <!-- ANIMATED TWINKLING STARS -->
-  <g filter="url(#starGlow)">
-    <!-- Star 1 -->
-    <use href="#sparkle" x="140" y="60" width="24" height="24" fill="#fbcfe8">
-      <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite" />
-      <animateTransform attributeName="transform" type="rotate" from="0 152 72" to="360 152 72" dur="8s" repeatCount="indefinite" />
-    </use>
-    <!-- Star 2 -->
-    <use href="#sparkle" x="1020" y="80" width="20" height="20" fill="#c084fc">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.5s" begin="0.5s" repeatCount="indefinite" />
-    </use>
-    <!-- Star 3 -->
-    <use href="#sparkle" x="210" y="230" width="16" height="16" fill="#818cf8">
-      <animate attributeName="opacity" values="0.1;0.9;0.1" dur="3s" begin="1s" repeatCount="indefinite" />
-    </use>
-    <!-- Star 4 -->
-    <use href="#sparkle" x="950" y="200" width="28" height="28" fill="#f472b6">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.8s" begin="0.2s" repeatCount="indefinite" />
-      <animateTransform attributeName="transform" type="rotate" from="360 964 214" to="0 964 214" dur="10s" repeatCount="indefinite" />
-    </use>
-    <!-- Star 5 -->
-    <use href="#sparkle" x="580" y="40" width="14" height="14" fill="#fbcfe8">
-      <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" begin="1.5s" repeatCount="indefinite" />
-    </use>
+  <!-- Geometric grid dots -->
+  <circle cx="100" cy="100" r="2" fill="#f472b6" opacity="0.5"/>
+  <circle cx="1100" cy="200" r="2" fill="#a855f7" opacity="0.5"/>
+  <circle cx="300" cy="200" r="2" fill="#f472b6" opacity="0.3"/>
+  <circle cx="900" cy="100" r="2" fill="#a855f7" opacity="0.3"/>
+
+  <!-- Glowing Star Accent -->
+  <g filter="url(#neonGlow)">
+    <path d="M 600 30 L 605 45 L 620 50 L 605 55 L 600 70 L 595 55 L 580 50 L 595 45 Z" fill="#f472b6" opacity="0.8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite" />
+    </path>
   </g>
 
-  <!-- Pulsing Hearts -->
-  <use href="#heart" x="80" y="160" width="24" height="24" fill="#f472b6" opacity="0.6">
-    <animate attributeName="opacity" values="0.4;0.9;0.4" dur="2s" repeatCount="indefinite" />
-  </use>
-  <use href="#heart" x="1060" y="140" width="20" height="20" fill="#c084fc" opacity="0.6">
-    <animate attributeName="opacity" values="0.5;1;0.5" dur="2.4s" repeatCount="indefinite" />
-  </use>
-
-  <!-- Name (Glowing) -->
-  <text x="600" y="150"
-        font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
-        font-size="76"
-        font-weight="700"
+  <!-- Name (Neon Glowing) -->
+  <text x="600" y="145"
+        font-family="'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="85"
+        font-weight="800"
         text-anchor="middle"
         fill="url(#textGrad)"
-        letter-spacing="1"
-        filter="url(#starGlow)">
-    Priya Parmar
+        letter-spacing="4"
+        filter="url(#neonGlow)">
+    PRIYA PARMAR
   </text>
 
-  <!-- Divider -->
-  <text x="600" y="192"
-        font-family="Arial, sans-serif"
-        font-size="20"
-        text-anchor="middle"
-        fill="#c084fc"
-        opacity="0.8">
-    ✦   ✦   ✦
-  </text>
+  <!-- Sharp Divider -->
+  <line x1="400" y1="180" x2="800" y2="180" stroke="#a855f7" stroke-width="2" opacity="0.6"/>
 
-  <!-- Subtitle -->
-  <text x="600" y="226"
+  <!-- Sleek Subtitle -->
+  <text x="600" y="220"
         font-family="'Fira Code', 'Courier New', monospace"
-        font-size="20"
-        font-weight="500"
-        text-anchor="middle"
-        fill="#e2e8f0"
-        opacity="0.9">
-    software developer  ·  cute uis &amp; powerful web apps
-  </text>
-
-  <!-- Kaomoji -->
-  <text x="600" y="262"
-        font-family="Arial, sans-serif"
         font-size="18"
+        font-weight="600"
         text-anchor="middle"
         fill="#f472b6"
+        letter-spacing="2"
         opacity="0.9">
-    ꒰ঌ( ˶ˆ ᗜ ˆ˵ )໒꒱
+    &lt; SOFTWARE DEVELOPER /&gt;
   </text>
 
-  <!-- Glowing wavy line -->
-  <path d="M 0 300 Q 150 280, 300 300 T 600 300 T 900 300 T 1200 300"
-        fill="none"
-        stroke="#db2777"
-        stroke-width="3"
-        opacity="0.7"
-        filter="url(#starGlow)"/>
 </svg>
