@@ -1,26 +1,22 @@
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    PRIYA PARMAR · README                    -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/prihea/prihea/main/banner.svg" alt="Priya Parmar banner" width="100%" />
+<img src="https://raw.githubusercontent.com/PriheaParmar/PriheaParmar/main/banner.svg" alt="Priya Parmar banner" width="100%" />
 
-  <br/><br/>
+<br/><br/>
 
-  <a href="https://prihea-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/portfolio-ffe4e6?style=for-the-badge&logo=vercel&logoColor=db2777" />
-  </a>
-  <a href="https://www.linkedin.com/in/prihea">
-    <img src="https://img.shields.io/badge/linkedin-e0f2fe?style=for-the-badge&logo=linkedin&logoColor=0369a1" />
-  </a>
-  <a href="mailto:thepriyaparmar@gmail.com">
-    <img src="https://img.shields.io/badge/email-f3e8ff?style=for-the-badge&logo=gmail&logoColor=7e22ce" />
-  </a>
+<a href="https://prihea-portfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/portfolio-ffe4e6?style=for-the-badge&logo=vercel&logoColor=db2777" />
+</a>
+<a href="https://www.linkedin.com/in/prihea">
+  <img src="https://img.shields.io/badge/linkedin-e0f2fe?style=for-the-badge&logo=linkedin&logoColor=0369a1" />
+</a>
+<a href="mailto:thepriyaparmar@gmail.com">
+  <img src="https://img.shields.io/badge/email-f3e8ff?style=for-the-badge&logo=gmail&logoColor=7e22ce" />
+</a>
 
-  <br/><br/>
+<br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=DB2777&center=true&vCenter=true&width=600&lines=building+cute+UIs+%26+powerful+web+apps+%E2%98%81%EF%B8%8F;always+learning+%E2%80%A2+always+building+%E2%80%A2+always+improving+%F0%9F%8C%99;welcome+to+my+little+corner+of+github+%F0%9F%92%96" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=DB2777&center=true&vCenter=true&width=600&lines=building+cute+UIs+%26+powerful+web+apps+%E2%98%81%EF%B8%8F;always+learning+%E2%80%A2+always+building+%E2%80%A2+always+improving+%F0%9F%8C%99;welcome+to+my+little+corner+of+github+%F0%9F%92%96" />
 
 </div>
 
@@ -28,7 +24,12 @@
 
 <div align="center">
 
-### 🎀 about me
+<h3>🎀 about me</h3>
+
+<pre>
+꒰ঌ( • ˕ • )໒꒱   a developer who believes code can be both powerful & pretty
+                  currently crafting soft interfaces & solid backends
+</pre>
 
 </div>
 
@@ -36,7 +37,7 @@
 
 <div align="center">
 
-### ✦ tech stack ✦
+<h3>✦ tech stack ✦</h3>
 
 <details open>
 <summary><b>💻 languages</b></summary>
@@ -74,14 +75,14 @@
 
 <div align="center">
 
-### 📊 github stats
+<h3>📊 github stats</h3>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=prihea&show_icons=true&theme=rose&hide_border=true&bg_color=fff0f5&title_color=db2777&icon_color=db2777&text_color=4c1d95&include_all_commits=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prihea&layout=compact&theme=rose&hide_border=true&bg_color=fff0f5&title_color=db2777&text_color=4c1d95" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=PriheaParmar&show_icons=true&theme=rose&hide_border=true&bg_color=fff0f5&title_color=db2777&icon_color=db2777&text_color=4c1d95&include_all_commits=true&count_private=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PriheaParmar&layout=compact&theme=rose&hide_border=true&bg_color=fff0f5&title_color=db2777&text_color=4c1d95" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=prihea&theme=rose&hide_border=true&background=fff0f5&stroke=db2777&ring=db2777&fire=f472b6&currStreakLabel=7e22ce" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=PriheaParmar&theme=rose&hide_border=true&background=fff0f5&stroke=db2777&ring=db2777&fire=f472b6&currStreakLabel=7e22ce" />
 
 </div>
 
@@ -89,9 +90,9 @@
 
 <div align="center">
 
-### 🌸 a little extra
+<h3>🌸 a little extra</h3>
 
-<img src="https://github-profile-trophy.vercel.app/?username=prihea&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=PriheaParmar&theme=flat&no-frame=true&no-bg=true&margin-w=8&column=7" />
 
 </div>
 
@@ -99,7 +100,7 @@
 
 <div align="center">
 
-### 🤍 connect
+<h3>🤍 connect</h3>
 
 💌 <b>thepriyaparmar@gmail.com</b> ·
 🔗 <a href="https://www.linkedin.com/in/prihea">linkedin.com/in/prihea</a> ·
@@ -111,10 +112,10 @@
 
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/prihea/prihea/main/banner.svg" alt="thanks for visiting" width="100%" />
+<img src="https://raw.githubusercontent.com/PriheaParmar/PriheaParmar/main/banner.svg" alt="thanks for visiting" width="100%" />
 
-  <br/>
+<br/>
 
-  <sub>✦ thanks for stopping by — come back soon ✦</sub>
+<sub>✦ thanks for stopping by — come back soon ✦</sub>
 
 </div>
