@@ -16,7 +16,7 @@
 
 <img src="./assets/t-tools.svg" alt="tools: Git, GitHub, Postman, Figma, VS Code" width="100%"/>
 
-<br/>
+<br/><br/>
 
 <img src="./assets/h-hello.svg" alt="say hello" height="54"/>
 
@@ -26,9 +26,7 @@
 <a href="https://linkedin.com/in/prihea"><img src="./assets/b-linkedin.svg" alt="linkedin" height="36"/></a>
 <a href="mailto:thepriyaparmar@gmail.com"><img src="./assets/b-email.svg" alt="email" height="36"/></a>
 
-<br/><br/>
-
-<br/><br/>
+<br/>
 
 <img src="./assets/footer.svg" alt="thanks for stopping by" width="100%"/>
 
